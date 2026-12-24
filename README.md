@@ -1,6 +1,6 @@
 # ShakeBug
 
-![pod](https://badgen.net/badge/pod/v1.0.48/cyan) ![twitter](https://badgen.net/badge/icon/@shakebugtool?icon=twitter&label) ![discord](https://badgen.net/badge/icon/shakebug?icon=discord&label)
+![pod](https://badgen.net/badge/pod/v1.0.48/cyan) ![twitter](https://badgen.net/badge/icon/@shakebugtool?icon=twitter&label)
 
 
 Shakebug is an AI-powered bug, crash & product analytics platform for iOS, Android, Flutter, React Native, and web apps. Users can report an issue with a simple shake, click, or tap — capturing video reproductions, network logs, and device data so developers have everything they need to fix issues fast, all visible through their login panel. Crash AI automatically clusters identical crashes into a single issue with affected devices, OS versions, and trend data to help you prioritize. Session Journey and User Journey stitch sessions, events, bug reports, and crash data into a clear timeline — even for users who aren't logged in — so you can trace the exact point things broke. Real-time product analytics tracks sessions, active users, stickiness, and app health alongside your quality data, and you can log custom events on any action in your app to track it through the Shakebug framework.
@@ -11,12 +11,12 @@ Sign up for a service at [https://www.shakebug.com](https://www.shakebug.com)
 1. Swift
 2. Objective-C
 3. SwiftUI
-4. Project with and without SceneDeleage
+4. Project with and without SceneDelegate
 
 ## Features
  ✅ Image bug reporting
 
- ✅ Screen-Recording bug beporting
+ ✅ Screen-Recording bug reporting
 
  ✅ Automatic Crash reporting
 
@@ -102,7 +102,7 @@ Then drag Shakebug.xcframework from Carthage folder to your Xcode project's sett
     
    ```swift
    // Swift
-   ShakeBugSDK.sharedInstance.initiateWithKey(“<Your Key>")
+   ShakeBugSDK.sharedInstance.initiateWithKey("<Your Key>")
    ```
     
    ```objective-c
@@ -223,18 +223,7 @@ ShakeBugSDK.sharedInstance.allowToReportBugByScreenCapture(false) // Default val
 // Objective-C
 [[ShakeBugSDK sharedInstance] allowToReportBugByScreenCapture:NO]; // Default value YES
 ```
-10. User can report bug either by shaking phone or by triggering default screen capture event. This method can be used to manage "shaking mobile" should trigger bug reporting or not.
-```swift
-// Swift
-ShakeBugSDK.sharedInstance.allowToReportBugByShakingMobile(true) // Default value true
-```
-
-```objective-c
-// Objective-C
-[[ShakeBugSDK sharedInstance] allowToReportBugByShakingMobile:YES]; // Default value YES
-```
-
-11. When a crash occurs, the SDK will automatically share a screen recording of the last 18-20 seconds of the application. If you pass false, it will not send the video with the crash report. By default, this is set to false. So if you want video with your each crash report then you have to call this function with value true. 
+10. When a crash occurs, the SDK will automatically share a screen recording of the last 18-20 seconds of the application. If you pass false, it will not send the video with the crash report. By default, this is set to false. So if you want video with your each crash report then you have to call this function with value true. 
 
 Note: When you make screen recording enable fro crash then it might compromise little UI performance of app.
 ```swift
